@@ -30,6 +30,27 @@ footer{padding:42px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
 html[data-theme="dark"]{color-scheme:dark;--bg:#0d1421;--surface:#151f30;--ink:#eef2f8;--muted:#9aa8bc;--line:#263348;--shadow:0 18px 50px #0004}
 html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}html[data-theme="dark"] header{background:#101a2bed;border-color:var(--line)}html[data-theme="dark"] .search,html[data-theme="dark"] .icon,html[data-theme="dark"] .category,html[data-theme="dark"] .side-filter,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .sort{background:var(--surface);border-color:var(--line);color:var(--ink)}html[data-theme="dark"] .search input{color:var(--ink)}html[data-theme="dark"] .benefit{background:var(--surface);border-color:var(--line)}html[data-theme="dark"] .category i{background:#29264b}html[data-theme="dark"] .filter{color:#aab6c9}html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:#302b60;color:#d7d0ff}html[data-theme="dark"] .add{background:#202c40;color:#e9eef8;border-color:#34435a}html[data-theme="dark"] .review blockquote{color:#b4bfd0}html[data-theme="dark"] .drawer{background:#151f30;color:var(--ink)}html[data-theme="dark"] .cart-row{border-color:var(--line)}html[data-theme="dark"] .qty button,html[data-theme="dark"] .close{background:#253248;color:var(--ink);border-color:var(--line)}html[data-theme="dark"] .foot-bottom{border-color:var(--line)}
+
+/* Dark theme finishing touches */
+html[data-theme="dark"] .topline{background:#070d18;color:#c7d2e4}
+html[data-theme="dark"] .topline strong{color:#b9f2df}
+html[data-theme="dark"] .category small,html[data-theme="dark"] .benefit small,html[data-theme="dark"] .section-sub{color:#9aa8bc}
+html[data-theme="dark"] .category i,html[data-theme="dark"] .benefit i{background:#29264b;color:#b9afff}
+html[data-theme="dark"] .feature{background:#182c31}
+html[data-theme="dark"] .feature-copy p{color:#b1c5bf}
+html[data-theme="dark"] .feature-copy .eyebrow{color:#9be7d0}
+html[data-theme="dark"] .tag{background:#263349;color:#e3eaf5}
+html[data-theme="dark"] .tag.hot{background:#4a2c28;color:#ffc0a9}
+html[data-theme="dark"] .wish{background:#182438;color:#c6d0e0}
+html[data-theme="dark"] .wish.on{color:#ff7c9d}
+html[data-theme="dark"] .empty{background:var(--surface);border-color:#34435a;color:var(--muted)}
+html[data-theme="dark"] .mobile-nav{background:#151f30;border-color:var(--line)}
+html[data-theme="dark"] .mobile-nav a{color:#d4dced}
+html[data-theme="dark"] .mobile-nav a:hover{color:#b9afff}
+html[data-theme="dark"] .cart-empty{color:#aab6c9}
+html[data-theme="dark"] .drawer-head,html[data-theme="dark"] .cart-foot{border-color:var(--line)}
+html[data-theme="dark"] .newsletter input::placeholder{color:#9aa8bc}
+html[data-theme="dark"] .sort:focus,html[data-theme="dark"] .search:focus-within{outline:2px solid #776aff;outline-offset:2px}
 </style>
 </head>
 <body>
